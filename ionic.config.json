@@ -1,0 +1,7 @@
+{
+  "name": "cap-browser-issue-54677",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
